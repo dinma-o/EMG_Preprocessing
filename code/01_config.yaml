@@ -1,0 +1,12 @@
+# 01_config.yaml — complete set of keys
+fs: 1000              # sampling rate (Hz)
+mains_freq: 60        # 60 in NA/Colombia/Canada; set to 50 if needed (or "auto")
+hp_cutoff: 20         # high-pass cutoff (Hz)
+lp_cutoff: 450        # low-pass cutoff (Hz)
+env_lp: 10            # envelope smoothing LPF (Hz)
+notch_harmonics: 3    # apply notch at 60, 120, 180 (or 50, 100, 150)
+q_notch: 30           # notch Q-factor (narrow)
+raw_dir: "data/SEMG_DB1/raw"
+interim_dir: "data/SEMG_DB1/interim"
+processed_dir: "data/SEMG_DB1/processed"
+fig_dir: "figures"
